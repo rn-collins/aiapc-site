@@ -73,9 +73,9 @@ function handleContactSubmit(e) {
   var message=document.getElementById('cf-message').value.trim();
   var subject='AIAPC Inquiry: '+inquiryType;
   var body='Name: '+name+'\nEmail: '+email+'\nInquiry Type: '+inquiryType+'\n\nMessage:\n'+message;
-  window.location.href='mailto:collins.ra@northeastern.edu?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  window.open('https://www.linkedin.com/in/rn-collins/','_blank','noopener');
   status.classList.add('contact-status-success');
-  status.textContent='Email draft opened. Your message has not been sent until you review and send it in your email application.';
+  status.textContent='My LinkedIn opened in a new tab. Send your message there; nothing was sent from this page.';
 }
 
 // ── HASH ROUTING ON LOAD ──
